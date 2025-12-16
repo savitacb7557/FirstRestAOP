@@ -1,0 +1,312 @@
+
+2025-12-03 05:18:48 | INFO  | com.tcs.boot.RestfulApiApplication | Starting RestfulApiApplication using Java 17.0.13 with PID 461016 (/home/labuser/Documents/workspace-spring-tools-for-eclipse-4.32.1.RELEASE/FirstRestAOP/target/classes started by labuser in /home/labuser/Documents/workspace-spring-tools-for-eclipse-4.32.1.RELEASE/FirstRestAOP)
+2025-12-03 05:18:48 | INFO  | com.tcs.boot.RestfulApiApplication | No active profile set, falling back to 1 default profile: "default"
+2025-12-03 05:18:48 | INFO  | org.springframework.data.repository.config.RepositoryConfigurationDelegate | Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-03 05:18:48 | INFO  | org.springframework.data.repository.config.RepositoryConfigurationDelegate | Finished Spring Data repository scanning in 10 ms. Found 1 JPA repository interface.
+2025-12-03 05:18:48 | INFO  | org.springframework.boot.tomcat.TomcatWebServer | Tomcat initialized with port 9080 (http)
+2025-12-03 05:18:48 | INFO  | org.apache.catalina.core.StandardService | Starting service [Tomcat]
+2025-12-03 05:18:48 | INFO  | org.apache.catalina.core.StandardEngine | Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-12-03 05:18:48 | INFO  | org.springframework.boot.web.context.servlet.WebApplicationContextInitializer | Root WebApplicationContext: initialization completed in 370 ms
+2025-12-03 05:18:48 | INFO  | org.hibernate.jpa.internal.util.LogHelper | HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-03 05:18:48 | INFO  | org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo | No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-03 05:18:48 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-4 - Starting...
+2025-12-03 05:18:48 | INFO  | com.zaxxer.hikari.pool.HikariPool | HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@803d5c8
+2025-12-03 05:18:48 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-4 - Start completed.
+2025-12-03 05:18:48 | INFO  | org.hibernate.orm.connections.pooling | HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/Training]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.40
+	Default catalog/schema: Training/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-03 05:18:49 | INFO  | org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator | HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-03 05:18:49 | INFO  | org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean | Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 05:18:49 | WARN  | org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration | spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-03 05:18:50 | INFO  | org.springframework.boot.tomcat.TomcatWebServer | Tomcat started on port 9080 (http) with context path '/'
+2025-12-03 05:18:50 | INFO  | com.tcs.boot.RestfulApiApplication | Started RestfulApiApplication in 1.773 seconds (process running for 445.671)
+2025-12-03 05:18:50 | INFO  | org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener | Condition evaluation unchanged
+2025-12-03 05:19:07 | INFO  | org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] | Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-03 05:19:07 | INFO  | org.springframework.web.servlet.DispatcherServlet | Initializing Servlet 'dispatcherServlet'
+2025-12-03 05:19:07 | INFO  | org.springframework.web.servlet.DispatcherServlet | Completed initialization in 1 ms
+2025-12-03 05:21:46 | INFO  | org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener | Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-12-03 05:21:46 | INFO  | org.springframework.boot.tomcat.GracefulShutdown | Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-03 05:21:46 | INFO  | org.springframework.boot.tomcat.GracefulShutdown | Graceful shutdown complete
+2025-12-03 05:21:46 | INFO  | org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean | Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 05:21:46 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-4 - Shutdown initiated...
+2025-12-03 05:21:46 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-4 - Shutdown completed.
+2025-12-03 05:21:46 | INFO  | com.tcs.boot.RestfulApiApplication | Starting RestfulApiApplication using Java 17.0.13 with PID 461016 (/home/labuser/Documents/workspace-spring-tools-for-eclipse-4.32.1.RELEASE/FirstRestAOP/target/classes started by labuser in /home/labuser/Documents/workspace-spring-tools-for-eclipse-4.32.1.RELEASE/FirstRestAOP)
+2025-12-03 05:21:46 | INFO  | com.tcs.boot.RestfulApiApplication | No active profile set, falling back to 1 default profile: "default"
+2025-12-03 05:21:47 | INFO  | org.springframework.data.repository.config.RepositoryConfigurationDelegate | Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-03 05:21:47 | INFO  | org.springframework.data.repository.config.RepositoryConfigurationDelegate | Finished Spring Data repository scanning in 6 ms. Found 1 JPA repository interface.
+2025-12-03 05:21:47 | INFO  | org.springframework.boot.tomcat.TomcatWebServer | Tomcat initialized with port 9080 (http)
+2025-12-03 05:21:47 | INFO  | org.apache.catalina.core.StandardService | Starting service [Tomcat]
+2025-12-03 05:21:47 | INFO  | org.apache.catalina.core.StandardEngine | Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-12-03 05:21:47 | INFO  | org.springframework.boot.web.context.servlet.WebApplicationContextInitializer | Root WebApplicationContext: initialization completed in 527 ms
+2025-12-03 05:21:47 | INFO  | org.hibernate.jpa.internal.util.LogHelper | HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-03 05:21:47 | INFO  | org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo | No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-03 05:21:47 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-5 - Starting...
+2025-12-03 05:21:47 | INFO  | com.zaxxer.hikari.pool.HikariPool | HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@458f0171
+2025-12-03 05:21:47 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-5 - Start completed.
+2025-12-03 05:21:47 | INFO  | org.hibernate.orm.connections.pooling | HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/Training]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.40
+	Default catalog/schema: Training/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-03 05:21:47 | INFO  | org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator | HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-03 05:21:48 | INFO  | org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean | Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 05:21:48 | WARN  | org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration | spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-03 05:21:49 | INFO  | org.springframework.boot.tomcat.TomcatWebServer | Tomcat started on port 9080 (http) with context path '/'
+2025-12-03 05:21:49 | INFO  | com.tcs.boot.RestfulApiApplication | Started RestfulApiApplication in 2.715 seconds (process running for 625.015)
+2025-12-03 05:21:49 | INFO  | org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener | Condition evaluation unchanged
+2025-12-03 05:21:59 | INFO  | org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener | Restarting due to 5 class path changes (0 additions, 1 deletion, 4 modifications)
+2025-12-03 05:21:59 | INFO  | org.springframework.boot.tomcat.GracefulShutdown | Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-03 05:21:59 | INFO  | org.springframework.boot.tomcat.GracefulShutdown | Graceful shutdown complete
+2025-12-03 05:21:59 | INFO  | org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean | Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 05:21:59 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-5 - Shutdown initiated...
+2025-12-03 05:21:59 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-5 - Shutdown completed.
+2025-12-03 05:22:00 | INFO  | com.tcs.boot.RestfulApiApplication | Starting RestfulApiApplication using Java 17.0.13 with PID 461016 (/home/labuser/Documents/workspace-spring-tools-for-eclipse-4.32.1.RELEASE/FirstRestAOP/target/classes started by labuser in /home/labuser/Documents/workspace-spring-tools-for-eclipse-4.32.1.RELEASE/FirstRestAOP)
+2025-12-03 05:22:00 | INFO  | com.tcs.boot.RestfulApiApplication | No active profile set, falling back to 1 default profile: "default"
+2025-12-03 05:22:00 | INFO  | org.springframework.data.repository.config.RepositoryConfigurationDelegate | Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-03 05:22:00 | INFO  | org.springframework.data.repository.config.RepositoryConfigurationDelegate | Finished Spring Data repository scanning in 11 ms. Found 1 JPA repository interface.
+2025-12-03 05:22:00 | INFO  | org.springframework.boot.tomcat.TomcatWebServer | Tomcat initialized with port 9080 (http)
+2025-12-03 05:22:00 | INFO  | org.apache.catalina.core.StandardService | Starting service [Tomcat]
+2025-12-03 05:22:00 | INFO  | org.apache.catalina.core.StandardEngine | Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-12-03 05:22:00 | INFO  | org.springframework.boot.web.context.servlet.WebApplicationContextInitializer | Root WebApplicationContext: initialization completed in 745 ms
+2025-12-03 05:22:01 | INFO  | org.hibernate.jpa.internal.util.LogHelper | HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-03 05:22:01 | INFO  | org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo | No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-03 05:22:01 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-6 - Starting...
+2025-12-03 05:22:01 | INFO  | com.zaxxer.hikari.pool.HikariPool | HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7a28e716
+2025-12-03 05:22:01 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-6 - Start completed.
+2025-12-03 05:22:01 | INFO  | org.hibernate.orm.connections.pooling | HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/Training]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.40
+	Default catalog/schema: Training/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-03 05:22:01 | INFO  | org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator | HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-03 05:22:01 | INFO  | org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean | Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 05:22:02 | WARN  | org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration | spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-03 05:22:03 | INFO  | org.springframework.boot.tomcat.TomcatWebServer | Tomcat started on port 9080 (http) with context path '/'
+2025-12-03 05:22:03 | INFO  | com.tcs.boot.RestfulApiApplication | Started RestfulApiApplication in 3.144 seconds (process running for 638.694)
+2025-12-03 05:22:03 | INFO  | org.springframework.boot.tomcat.GracefulShutdown | Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-03 05:22:03 | INFO  | org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener | Condition evaluation unchanged
+2025-12-03 05:22:03 | INFO  | org.springframework.boot.tomcat.GracefulShutdown | Graceful shutdown complete
+2025-12-03 05:22:03 | INFO  | org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean | Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 05:22:03 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-6 - Shutdown initiated...
+2025-12-03 05:22:03 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-6 - Shutdown completed.
+2025-12-03 05:22:12 | INFO  | com.tcs.boot.RestfulApiApplication | Starting RestfulApiApplication using Java 17.0.13 with PID 505971 (/home/labuser/Documents/workspace-spring-tools-for-eclipse-4.32.1.RELEASE/FirstRestAOP/target/classes started by labuser in /home/labuser/Documents/workspace-spring-tools-for-eclipse-4.32.1.RELEASE/FirstRestAOP)
+2025-12-03 05:22:12 | INFO  | com.tcs.boot.RestfulApiApplication | No active profile set, falling back to 1 default profile: "default"
+2025-12-03 05:22:12 | INFO  | org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor | Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-12-03 05:22:12 | INFO  | org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor | For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-12-03 05:22:13 | INFO  | org.springframework.data.repository.config.RepositoryConfigurationDelegate | Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-03 05:22:13 | INFO  | org.springframework.data.repository.config.RepositoryConfigurationDelegate | Finished Spring Data repository scanning in 107 ms. Found 1 JPA repository interface.
+2025-12-03 05:22:15 | INFO  | org.springframework.boot.tomcat.TomcatWebServer | Tomcat initialized with port 9080 (http)
+2025-12-03 05:22:15 | INFO  | org.apache.catalina.core.StandardService | Starting service [Tomcat]
+2025-12-03 05:22:15 | INFO  | org.apache.catalina.core.StandardEngine | Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-12-03 05:22:15 | INFO  | org.springframework.boot.web.context.servlet.WebApplicationContextInitializer | Root WebApplicationContext: initialization completed in 2614 ms
+2025-12-03 05:22:15 | INFO  | org.hibernate.jpa.internal.util.LogHelper | HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-03 05:22:15 | INFO  | org.hibernate.Version | HHH000412: Hibernate ORM core version 7.1.8.Final
+2025-12-03 05:22:16 | INFO  | org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo | No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-03 05:22:16 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-1 - Starting...
+2025-12-03 05:22:16 | INFO  | com.zaxxer.hikari.pool.HikariPool | HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5e616936
+2025-12-03 05:22:16 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-1 - Start completed.
+2025-12-03 05:22:16 | INFO  | org.hibernate.orm.connections.pooling | HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/Training]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.40
+	Default catalog/schema: Training/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-03 05:22:18 | INFO  | org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator | HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-03 05:22:18 | INFO  | org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean | Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 05:22:19 | INFO  | org.springframework.data.jpa.repository.query.QueryEnhancerFactories | Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-03 05:22:19 | WARN  | org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration | spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-03 05:22:20 | INFO  | org.springframework.boot.tomcat.TomcatWebServer | Tomcat started on port 9080 (http) with context path '/'
+2025-12-03 05:22:20 | INFO  | com.tcs.boot.RestfulApiApplication | Started RestfulApiApplication in 8.803 seconds (process running for 10.221)
+2025-12-03 05:22:38 | INFO  | org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] | Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-03 05:22:38 | INFO  | org.springframework.web.servlet.DispatcherServlet | Initializing Servlet 'dispatcherServlet'
+2025-12-03 05:22:38 | INFO  | org.springframework.web.servlet.DispatcherServlet | Completed initialization in 3 ms
+2025-12-03 05:22:38 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: ResponseEntity com.tcs.boot.LoanController.loanApplication(Loan)
+2025-12-03 05:22:39 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Loan{loanId=0, borrowerName='clay and Hanna ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:39 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Loan com.tcs.boot.LoanService.addLone(Loan)
+2025-12-03 05:22:39 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Loan{loanId=0, borrowerName='clay and Hanna ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:39 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Object org.springframework.data.repository.CrudRepository.save(Object)
+2025-12-03 05:22:39 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Loan{loanId=0, borrowerName='clay and Hanna ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:39 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked.... Object org.springframework.data.repository.CrudRepository.save(Object)
+2025-12-03 05:22:39 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked :: Loan{loanId=1, borrowerName='clay and Hanna ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:39 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect2 | After Returning method invoked :: Loan{loanId=1, borrowerName='clay and Hanna ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:39 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked.... Loan com.tcs.boot.LoanService.addLone(Loan)
+2025-12-03 05:22:39 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked :: Loan{loanId=1, borrowerName='clay and Hanna ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:39 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect2 | After Returning method invoked :: Loan{loanId=1, borrowerName='clay and Hanna ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:39 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked :: Loan{loanId=1, borrowerName='clay and Hanna ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:49 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: ResponseEntity com.tcs.boot.LoanController.loanApplication(Loan)
+2025-12-03 05:22:49 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Loan{loanId=0, borrowerName='clay ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:49 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Loan com.tcs.boot.LoanService.addLone(Loan)
+2025-12-03 05:22:49 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Loan{loanId=0, borrowerName='clay ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:49 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Object org.springframework.data.repository.CrudRepository.save(Object)
+2025-12-03 05:22:49 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Loan{loanId=0, borrowerName='clay ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:49 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked.... Object org.springframework.data.repository.CrudRepository.save(Object)
+2025-12-03 05:22:49 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked :: Loan{loanId=2, borrowerName='clay ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:49 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect2 | After Returning method invoked :: Loan{loanId=2, borrowerName='clay ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:49 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked.... Loan com.tcs.boot.LoanService.addLone(Loan)
+2025-12-03 05:22:49 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked :: Loan{loanId=2, borrowerName='clay ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:49 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect2 | After Returning method invoked :: Loan{loanId=2, borrowerName='clay ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:49 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked :: Loan{loanId=2, borrowerName='clay ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:56 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: ResponseEntity com.tcs.boot.LoanController.loanApplication(Loan)
+2025-12-03 05:22:56 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Loan{loanId=0, borrowerName='hanna ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:56 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Loan com.tcs.boot.LoanService.addLone(Loan)
+2025-12-03 05:22:56 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Loan{loanId=0, borrowerName='hanna ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:56 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Object org.springframework.data.repository.CrudRepository.save(Object)
+2025-12-03 05:22:56 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Loan{loanId=0, borrowerName='hanna ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:56 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked.... Object org.springframework.data.repository.CrudRepository.save(Object)
+2025-12-03 05:22:56 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked :: Loan{loanId=3, borrowerName='hanna ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:56 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect2 | After Returning method invoked :: Loan{loanId=3, borrowerName='hanna ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:56 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked.... Loan com.tcs.boot.LoanService.addLone(Loan)
+2025-12-03 05:22:56 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked :: Loan{loanId=3, borrowerName='hanna ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:56 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect2 | After Returning method invoked :: Loan{loanId=3, borrowerName='hanna ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:22:56 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked :: Loan{loanId=3, borrowerName='hanna ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:23:09 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: ResponseEntity com.tcs.boot.LoanController.loanApplication(Loan)
+2025-12-03 05:23:09 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Loan{loanId=0, borrowerName='Tom ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:23:09 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Loan com.tcs.boot.LoanService.addLone(Loan)
+2025-12-03 05:23:09 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Loan{loanId=0, borrowerName='Tom ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:23:09 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Object org.springframework.data.repository.CrudRepository.save(Object)
+2025-12-03 05:23:09 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: Loan{loanId=0, borrowerName='Tom ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:23:09 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked.... Object org.springframework.data.repository.CrudRepository.save(Object)
+2025-12-03 05:23:09 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked :: Loan{loanId=4, borrowerName='Tom ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:23:09 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect2 | After Returning method invoked :: Loan{loanId=4, borrowerName='Tom ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:23:09 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked.... Loan com.tcs.boot.LoanService.addLone(Loan)
+2025-12-03 05:23:09 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked :: Loan{loanId=4, borrowerName='Tom ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:23:09 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect2 | After Returning method invoked :: Loan{loanId=4, borrowerName='Tom ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:23:09 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | After method invoked :: Loan{loanId=4, borrowerName='Tom ', dateBorrowed='2025-11-26', amount=70000.0, tenure=2, balanceEMI=17, loanStatus=false}
+2025-12-03 05:23:17 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect3 | Before method invoked :: List com.tcs.boot.LoanController.getLoans()
+2025-12-03 05:23:17 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect2 | After method invoked :: java.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for length 0
+2025-12-03 05:23:17 | ERROR | org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/].[dispatcherServlet] | Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for length 0] with root causejava.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at com.tcs.boot.aop.RecourceInterceptorAscpect3.around(RecourceInterceptorAscpect3.java:26)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethodWithGivenArgs(AbstractAspectJAdvice.java:648)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethod(AbstractAspectJAdvice.java:630)
+	at org.springframework.aop.aspectj.AspectJAroundAdvice.invoke(AspectJAroundAdvice.java:70)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.aspectj.AspectJAfterThrowingAdvice.invoke(AspectJAfterThrowingAdvice.java:63)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:56)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:96)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:719)
+	at com.tcs.boot.LoanController$$SpringCGLIB$$0.getLoans(<generated>)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+2025-12-03 05:23:39 | INFO  | org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener | Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-12-03 05:23:39 | INFO  | org.springframework.boot.tomcat.GracefulShutdown | Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-03 05:23:39 | INFO  | org.springframework.boot.tomcat.GracefulShutdown | Graceful shutdown complete
+2025-12-03 05:23:40 | INFO  | org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean | Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 05:23:40 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-1 - Shutdown initiated...
+2025-12-03 05:23:40 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-1 - Shutdown completed.
+2025-12-03 05:23:40 | INFO  | com.tcs.boot.RestfulApiApplication | Starting RestfulApiApplication using Java 17.0.13 with PID 505971 (/home/labuser/Documents/workspace-spring-tools-for-eclipse-4.32.1.RELEASE/FirstRestAOP/target/classes started by labuser in /home/labuser/Documents/workspace-spring-tools-for-eclipse-4.32.1.RELEASE/FirstRestAOP)
+2025-12-03 05:23:40 | INFO  | com.tcs.boot.RestfulApiApplication | No active profile set, falling back to 1 default profile: "default"
+2025-12-03 05:23:40 | INFO  | org.springframework.data.repository.config.RepositoryConfigurationDelegate | Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-03 05:23:40 | INFO  | org.springframework.data.repository.config.RepositoryConfigurationDelegate | Finished Spring Data repository scanning in 19 ms. Found 1 JPA repository interface.
+2025-12-03 05:23:41 | INFO  | org.springframework.boot.tomcat.TomcatWebServer | Tomcat initialized with port 9080 (http)
+2025-12-03 05:23:41 | INFO  | org.apache.catalina.core.StandardService | Starting service [Tomcat]
+2025-12-03 05:23:41 | INFO  | org.apache.catalina.core.StandardEngine | Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-12-03 05:23:41 | INFO  | org.springframework.boot.web.context.servlet.WebApplicationContextInitializer | Root WebApplicationContext: initialization completed in 1059 ms
+2025-12-03 05:23:41 | INFO  | org.hibernate.jpa.internal.util.LogHelper | HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-03 05:23:41 | INFO  | org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo | No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-03 05:23:41 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-2 - Starting...
+2025-12-03 05:23:41 | INFO  | com.zaxxer.hikari.pool.HikariPool | HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1470b4eb
+2025-12-03 05:23:41 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-2 - Start completed.
+2025-12-03 05:23:41 | INFO  | org.hibernate.orm.connections.pooling | HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/Training]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.40
+	Default catalog/schema: Training/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-03 05:23:41 | INFO  | org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator | HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-03 05:23:42 | INFO  | org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean | Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 05:23:42 | WARN  | org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration | spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-03 05:23:43 | INFO  | org.springframework.boot.tomcat.TomcatWebServer | Tomcat started on port 9080 (http) with context path '/'
+2025-12-03 05:23:43 | INFO  | com.tcs.boot.RestfulApiApplication | Started RestfulApiApplication in 2.891 seconds (process running for 92.553)
+2025-12-03 05:23:43 | INFO  | org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener | Condition evaluation unchanged
+2025-12-03 05:23:44 | INFO  | org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin | Application shutdown requested.
+2025-12-03 05:23:44 | INFO  | org.springframework.boot.tomcat.GracefulShutdown | Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-03 05:23:44 | INFO  | org.springframework.boot.tomcat.GracefulShutdown | Graceful shutdown complete
+2025-12-03 05:23:44 | INFO  | org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean | Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 05:23:44 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-2 - Shutdown initiated...
+2025-12-03 05:23:44 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-2 - Shutdown completed.
